@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/SABT.iml" filepath="$PROJECT_DIR$/.idea/SABT.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/admin-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/admin-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/colis-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/colis-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/livraison-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/livraison-service.main.iml" />
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,14 @@
+### Créer un colis
+POST http://localhost:8081/api/colis
+Content-Type: application/json
+
+{
+  "reference": "COLIS-001",
+  "destinataire": "Client Bouchaib",
+  "statut": "En route",
+  "latitude": 33.57,
+  "longitude": -7.59
+}
+
+### Voir la liste des colis
+GET http://localhost:8081/api/colis
